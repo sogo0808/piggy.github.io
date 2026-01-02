@@ -1,0 +1,117 @@
+<!DOCTYPE HTML>
+<!--
+	Hielo by TEMPLATED
+	templated.co @templatedco
+	Released for free under the Creative Commons Attribution 3.0 license (templated.co/license)
+-->
+<html>
+	<head>
+	<!-- TemplateBeginEditable name="doctitle" -->
+	<title>小豬迷露【官方網站】</title>
+	<!-- TemplateEndEditable -->
+	<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<!-- TemplateBeginEditable name="head" -->
+		<!-- TemplateEndEditable -->
+	</head>
+    <link rel="shortcut icon" href="../images/icon.png">
+	<body>
+
+		<!-- Header -->
+			<header id="header" class="alt">
+				<div class="logo"><a href="../index.html">小豬迷露</a></div>
+				<a href="#menu">Menu</a>
+			</header>
+
+		<!-- Nav -->
+			<nav id="menu">
+				<ul class="links">
+					<li><a href="../index.html">首頁</a></li>
+					<li><a href="#a01">關於我們</a></li>
+                    <li><a href="#a02">營區剪輯</a></li>
+                    <li><a href="#a03">營區設施</a></li>
+                    <li><a href="#a04">小豬不迷路</a></li>
+                    <li><a href="#a05">與我聯絡</a></li>
+					<li><a href="../index_3.html"><a href="index_3.html">訂位相關</a></li>
+                    
+                    
+                    
+
+			  </ul>
+			</nav>
+
+		<!-- Banner -->
+			<section class="banner full">
+				<article>
+					<img src="../images/slide01.jpg" alt="" />
+					<div class="inner">
+						<header>
+							<p>日出，賦予一天新的希望 <a href="https://templated.co"></a></p>
+							<h2>Hielo</h2>
+						</header>
+					</div>
+				</article>
+				<article>
+					<img src="../images/slide02.jpg" alt="" />
+					<div class="inner">
+						<header>
+							<p>遠上寒山石徑斜，白雲深處有人家-杜牧<山行>
+</p>
+							<h2></h2>
+						</header>
+					</div>
+				</article>
+				<article>
+					<img src="../images/slide03.jpg"  alt="" />
+					<div class="inner">
+						<header>
+							<p>墜落大地的星星點點螢光装點夏夜</p>
+							<h2></h2>
+						</header>
+					</div>
+				</article>
+				<article>
+					<img src="../images/slide04.jpg"  alt="" />
+					<div class="inner">
+						<header>
+							<p>日月之近，頂天立地，氣象萬千</p>
+							<h2></h2>
+						</header>
+					</div>
+				</article>
+				<article>
+					<img src="../images/slide05.jpg"  alt="" />
+					<div class="inner">
+						<header class="align-center">
+										<p>結合親子休閒生態體驗</p>										
+									</header>
+					</div>
+				</article>
+			</section>
+<div class="box">
+<!-- TemplateBeginEditable name="EditRegion3" -->EditRegion3<!-- TemplateEndEditable -->
+	<!-- Footer -->
+			<footer id="footer">
+				<div class="container">
+					<ul class="icons">
+						<li><a href="#" class="icon fa-twitter"><span class="label">Twitter</span></a></li>
+						<li><a href="https://www.facebook.com/PiggyCamping/" class="icon fa-facebook"><span class="label">Facebook</span></a></li>
+						<li><a href="#" class="icon fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="#" class="icon fa-envelope-o"><span class="label">Email</span></a></li>
+					</ul>
+				</div>
+				<div class="copyright">
+					&copy; Untitled. All rights reserved.
+				</div>
+			</footer>
+
+		<!-- Scripts -->
+			<script src="../assets/js/jquery.min.js"></script>
+			<script src="../assets/js/jquery.scrollex.min.js"></script>
+			<script src="../assets/js/skel.min.js"></script>
+			<script src="../assets/js/util.js"></script>
+			<script src="../assets/js/main.js"></script>
+
+	</body>
+</html>
